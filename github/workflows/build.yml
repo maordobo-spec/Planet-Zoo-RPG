@@ -1,0 +1,35 @@
+name
+:
+Build NeoForge Mod
+
+
+on
+:
+
+
+push
+:
+
+
+branches
+:
+1 item
+
+workflow_dispatch
+:
+null
+
+
+jobs
+:
+
+build
+:
+
+runs-on
+:
+ubuntu-latest
+
+
+steps
+:
